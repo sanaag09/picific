@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pacific Trails Resort :: Reservations</title>
+<style>
+    
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+header {
+    background-color: #004d99;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav {
+    background-color: #e6f0ff;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #004d99;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+}
+
+ul, dl {
+    margin-left: 20px;
+}
+
+footer {
+    background-color: #004d99;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer a {
+    color: #ffffcc;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Pacific Trails Resort</h1>
+</header>
+
+<nav>
+    <b>
+        <a href="index.html">Home</a>&nbsp;&nbsp;
+        <a href="yurts.html">Yurts</a>&nbsp;&nbsp;
+        <a href="activities.html">Activities</a>&nbsp;&nbsp;
+        <a href="reservations.html">Reservations</a>
+    </b>
+</nav>
+
+<main>
+    <h2>Make a Reservation</h2>
+    <p>Please fill out the form below to request a reservation. We will get back to you as soon as possible.</p>
+
+    <form action="mailto:saalaxmoxamed043@gmail.com" method="post" enctype="text/plain">
+        <label for="name"><strong>Name:</strong></label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email"><strong>Email:</strong></label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone"><strong>Phone:</strong></label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="checkin"><strong>Check-in Date:</strong></label><br>
+        <input type="date" id="checkin" name="checkin" required><br><br>
+
+        <label for="checkout"><strong>Check-out Date:</strong></label><br>
+        <input type="date" id="checkout" name="checkout" required><br><br>
+
+        <label for="guests"><strong>Number of Guests:</strong></label><br>
+        <input type="number" id="guests" name="guests" min="1" max="10" required><br><br>
+
+        <label for="message"><strong>Additional Requests:</strong></label><br>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+
+        <input type="submit" value="Submit Reservation">
+        <input type="reset" value="Clear Form">
+    </form>
+</main>
+
+<footer>
+    <small><i>Copyright © 2020 Pacific Trails Resort</i></small><br>
+    <a href="mailto:saalaxmoxamed043@gmail.com">saalaxmoxamed043@gmail.com</a>
+</footer>
+
+</body>
+</html>
